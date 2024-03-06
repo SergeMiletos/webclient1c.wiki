@@ -3,7 +3,7 @@
 The main purpose of this project was to get a plain table from external database and transform it to the pivot table
 with columns whose composition depends on the data source. 
 
-Since 1C:Enterprise subsystems (especially in older versions) have no (or over-complicated and slow) solutions, 
+Since 1C:Enterprise subsystems (especially in older versions) have no (or over-complicated and slow) solutions for pivoting, 
 this one seems to be much faster in every way. Dynamic columns composition is implemented with JSONB type field.
 
 But then the project grew a little bit. Now it is a Tapestry5/Hibernate web application, recieving data from 
